@@ -66,6 +66,10 @@ Copy the template, find-replace the ALL_CAPS placeholders, add content.
 
 When a review has a video, place the video embed **in the middle of the review** (between content sections), not at the bottom. This keeps readers engaged and breaks up the text naturally. The exact position depends on the review, but aim for roughly the halfway point — after the setup/summary sections and before the opinion/verdict sections.
 
+## Video Structured Data
+
+`uploadDate` in a VideoObject must be the full timestamp with time zone from the YouTube watch page (`itemprop="uploadDate"`), e.g. `2026-11-20T01:00:27-08:00`. Never a bare date like `2026-11-20` (Search Console warning). Applies to every page with a video.
+
 ## Shared CSS (`_includes/`)
 
 - `base.css` — global styles (nav, footer, variables, typography)
