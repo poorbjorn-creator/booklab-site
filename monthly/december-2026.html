@@ -101,23 +101,6 @@ section{padding:24px 0}
 .month-pill.special{background:rgba(230,169,25,.12);border-color:var(--gold)}
 .early-preview{display:inline-block;background:rgba(255,107,53,.15);color:#ff6b35;font-size:.75rem;padding:4px 14px;border-radius:12px;font-weight:600;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
 
-/* Hype Check styles */
-.hype-check{margin-top:16px;padding-top:14px;border-top:1px solid rgba(230,169,25,.1)}
-.hype-label{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
-.hype-buttons{display:flex;flex-wrap:wrap;gap:6px}
-.hype-btn{padding:6px 12px;border-radius:6px;border:1px solid rgba(230,169,25,.2);background:transparent;cursor:pointer;font-size:.8rem;font-family:'Inter',sans-serif;font-weight:500;color:var(--text);transition:all .15s;display:flex;align-items:center;gap:5px}
-.hype-btn:hover{border-color:var(--gold);color:var(--gold);background:rgba(230,169,25,.08)}
-.hype-btn.selected{border-color:var(--gold);color:var(--gold);background:rgba(230,169,25,.12)}
-.hype-results{display:flex;flex-direction:column;gap:5px}
-.hype-bar-row{display:flex;align-items:center;gap:8px;font-size:.78rem}
-.hype-bar-row .emoji{width:18px;text-align:center}
-.hype-bar-bg{flex:1;height:20px;background:rgba(255,255,255,.05);border-radius:3px;overflow:hidden;position:relative}
-.hype-bar-fill{height:100%;border-radius:3px;transition:width .6s cubic-bezier(.22,1,.36,1)}
-.hype-bar-fill.fire{background:rgba(232,69,14,.35)}
-.hype-bar-fill.curious{background:rgba(2,132,199,.35)}
-.hype-bar-fill.pass{background:rgba(107,114,128,.3)}
-.hype-pct{width:42px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:.75rem}
-.hype-bar-row .check{font-size:.65rem;color:var(--gold);width:14px}
 
 @media(max-width:600px){
   .book-card{padding:20px 18px;gap:14px;flex-direction:column}
@@ -161,7 +144,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 .read-if li{font-size:.96rem;line-height:1.6;color:var(--text);margin-bottom:6px;padding-left:22px}
 .pick-badge,.sponsored-pick-badge{letter-spacing:.1em}
 .btn-amazon{font-size:.9rem;padding:10px 22px}
-.hype-label{font-size:.75rem;color:var(--muted)}
 .browse-months h3,.container h3{text-transform:uppercase;letter-spacing:.08em}
 /* back to top: mobile only */
 .back-top{display:none}
@@ -375,22 +357,21 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <div style="max-width:900px;margin:0 auto;padding:12px 20px 0;font-size:.9rem"><a href="/articles/best-nonfiction-books-2026" style="color:var(--gold);font-weight:600">See the best of 2026 →</a></div>
 
 <header>
-<span class="early-preview">⚠️ Early Preview</span>
 <h1>December 2026</h1>
 <p class="subtitle">The most anticipated nonfiction books coming out this month</p>
 <span class="month-tag">December 2026 · 8 Books</span>
 
 <div class="divider"></div>
-<p class="intro">December is about foundations: what matter is made of, how life and mind work, and two AI books that disagree. Eight books, two lighter picks to close the year. No filler.</p>
-<p class="last-updated">Last updated: November 6, 2026 · This is an early preview. The final list, Pick of the Month and video will follow. Books may be added or swapped.</p>
+<p class="intro">December is about foundations: what matter is made of, how life and mind work, and two AI books that disagree. Eight books, two lighter picks to close the year. No filler. My Pick of the Month: <em>God AI</em>.</p>
+<p class="last-updated">Last updated: November 29, 2026 · Final list, with the Pick of the Month and the full video breakdown.</p>
 </header>
 
-<!-- Video placeholder -->
+<!-- Video -->
 <div class="video-section">
-<div style="background:var(--card);border-radius:var(--radius);padding:24px 20px;text-align:center;margin-bottom:10px;border:1px solid rgba(230,169,25,.12)">
-<p style="color:var(--cream);font-size:1rem;margin-bottom:4px">📺 Video coming soon</p>
-<p style="color:var(--muted);font-size:.85rem">The full breakdown will drop closer to December.</p>
+<div class="video-wrapper">
+<iframe src="https://www.youtube.com/embed/0rLgIsuleNY" title="December 2026 Nonfiction Releases: Atoms, Niels Bohr, Death &amp; Two AI Books" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
 </div>
+<p class="video-caption">Watch the full breakdown on YouTube</p>
 </div>
 
 <div class="authority-intro">
@@ -424,7 +405,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 </ul></div>
 <a href="https://www.amazon.com/s?k=The+Great+Atom+Debate+Paul+Halpern&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/six-easy-pieces-richard-feynman" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read Six Easy Pieces Review →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -450,7 +430,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <a href="https://www.amazon.com/s?k=The+Man+Who+Broke+Reality+Philip+Ball&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/a-brief-history-of-time-stephen-hawking" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read A Brief History of Time Review →</a>
 <a href="/articles/best-biographies" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Best Biographies →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -475,7 +454,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 </ul></div>
 <a href="https://www.amazon.com/s?k=The+Co-Creation+Olivia+Judson&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/the-selfish-gene-richard-dawkins" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read The Selfish Gene Review →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -501,14 +479,14 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <a href="https://www.amazon.com/s?k=The+Brain+at+Twilight+Tarvez+Tucker&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/the-denial-of-death-ernest-becker" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read The Denial of Death Review →</a>
 <a href="/articles/5-nonfiction-books-about-death-that-changed-how-i-think-about-living" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Books About Death →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
 <!-- BOOK 5 - God AI -->
-<div class="book-card" id="book-5" data-book-id="dec26-5">
+<div class="book-card pick-of-month" id="book-5" data-book-id="dec26-5">
 <img src="/images/covers/9781685893019.jpg" width="299" height="450" alt="God AI by Toby Walsh" class="book-cover" loading="lazy">
 <div class="book-card-content">
+<span class="pick-badge">Bjorn's Pick of the Month</span>
 <span class="book-num">05</span>
 <div class="book-title">God AI: <span class="book-sub">What to Expect When Machines Outsmart Us</span></div>
 <div class="book-author">Toby Walsh</div>
@@ -527,7 +505,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <a href="https://www.amazon.com/s?k=God+AI+Toby+Walsh&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/superintelligence-nick-bostrom" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read Superintelligence Review →</a>
 <a href="/articles/best-books-by-ai-founders" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">AI Founders Books →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -553,7 +530,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <a href="https://www.amazon.com/s?k=Hype+Immunity+Mike+Horton&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/the-coming-wave-mustafa-suleyman" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read The Coming Wave Review →</a>
 <a href="/articles/best-books-by-ai-founders" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">AI Founders Books →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -579,7 +555,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 <a href="https://www.amazon.com/s?k=Rules+of+Thumb+Mikael+Krogerus&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/reviews/the-80-20-principle-richard-koch" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Read The 80/20 Principle Review →</a>
 <a href="/articles/best-productivity-books" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Productivity &amp; Focus Books →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -604,7 +579,6 @@ header .month-tag{text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
 </ul></div>
 <a href="https://www.amazon.com/s?k=Eleven+Days+Laura+Thompson&tag=poorbjorn-20" target="_blank" rel="sponsored nofollow" class="btn-amazon">Buy on Amazon →</a>
 <a href="/articles/best-biographies" class="btn-amazon" style="background:var(--card);border:2px solid var(--gold);color:var(--gold);">Best Biographies →</a>
-<div class="hype-check"></div>
 </div>
 </div>
 
@@ -666,110 +640,6 @@ function toggle(){var o=ov.classList.toggle('open');bg.classList.toggle('open');
 btn.addEventListener('click',toggle);
 bg.addEventListener('click',toggle);
 ov.querySelectorAll('a').forEach(function(a){a.addEventListener('click',toggle);});
-})();
-</script>
-
-<script>
-// Hype Check - Cloudflare Worker backend
-(function(){
-var API = 'https://booklab-hype-check.poorbjorn.workers.dev';
-var EDITION = 'december-2026';
-var OPTIONS = [
-  {key:'preorder', label:'Pre-ordering', emoji:'🔥', cls:'fire'},
-  {key:'curious', label:'Curious', emoji:'🤔', cls:'curious'},
-  {key:'notforme', label:'Not for me', emoji:'🙅', cls:'pass'}
-];
-var LOCAL_KEY = 'booklab_hype_' + EDITION;
-function getLocal(){ try { return JSON.parse(localStorage.getItem(LOCAL_KEY)) || {}; } catch(e){ return {}; } }
-function setLocal(bookId, choice){ var v = getLocal(); v[bookId] = choice; localStorage.setItem(LOCAL_KEY, JSON.stringify(v)); }
-
-function renderButtons(container, bookId){
-  container.innerHTML = '';
-  var label = document.createElement('div');
-  label.className = 'hype-label';
-  label.textContent = '🔥 Hype Check - What\'s your move?';
-  container.appendChild(label);
-  var btns = document.createElement('div');
-  btns.className = 'hype-buttons';
-  OPTIONS.forEach(function(opt){
-    var b = document.createElement('button');
-    b.className = 'hype-btn';
-    b.innerHTML = '<span>'+opt.emoji+'</span> '+opt.label;
-    b.addEventListener('click', function(){
-      btns.querySelectorAll('button').forEach(function(btn){ btn.disabled = true; btn.style.opacity='.5'; });
-      b.classList.add('selected');
-      setLocal(bookId, opt.key);
-      fetch(API + '/vote', {
-        method: 'POST',
-        headers: {'Content-Type':'application/json'},
-        body: JSON.stringify({edition: EDITION, book: bookId, choice: opt.key})
-      }).then(function(r){ return r.json(); }).then(function(data){
-        if(data.votes) renderResults(container, bookId, data.votes, opt.key);
-      }).catch(function(){
-        var fallback = {}; fallback[opt.key] = 1;
-        renderResults(container, bookId, fallback, opt.key);
-      });
-    });
-    btns.appendChild(b);
-  });
-  container.appendChild(btns);
-}
-
-function renderResults(container, bookId, votes, userChoice){
-  container.innerHTML = '';
-  var label = document.createElement('div');
-  label.className = 'hype-label';
-  label.textContent = '🔥 Hype Check - Results';
-  container.appendChild(label);
-  var total = (votes.preorder||0) + (votes.curious||0) + (votes.notforme||0);
-  var results = document.createElement('div');
-  results.className = 'hype-results';
-  OPTIONS.forEach(function(opt){
-    var count = votes[opt.key] || 0;
-    var pct = total > 0 ? (count/total*100) : 0;
-    var row = document.createElement('div');
-    row.className = 'hype-bar-row';
-    row.innerHTML = '<span class="emoji">'+opt.emoji+'</span>' +
-      '<div class="hype-bar-bg"><div class="hype-bar-fill '+opt.cls+'" style="width:0%"></div></div>' +
-      '<span class="hype-pct">'+pct.toFixed(0)+'%</span>' +
-      '<span class="check">'+(userChoice===opt.key?'✓':'')+'</span>';
-    results.appendChild(row);
-    setTimeout(function(){ row.querySelector('.hype-bar-fill').style.width = pct + '%'; }, 50);
-  });
-  container.appendChild(results);
-}
-
-function init(){
-  var cards = document.querySelectorAll('.book-card[data-book-id]');
-  var localVotes = getLocal();
-  fetch(API + '/votes?edition=' + EDITION).then(function(r){ return r.json(); }).then(function(data){
-    var serverVotes = data.votes || {};
-    var serverVoted = data.voted || {};
-    cards.forEach(function(card){
-      var bookId = card.getAttribute('data-book-id');
-      var container = card.querySelector('.hype-check');
-      if(!container) return;
-      if(serverVoted[bookId] || localVotes[bookId]){
-        var votes = serverVotes[bookId] || {preorder:0,curious:0,notforme:0};
-        renderResults(container, bookId, votes, localVotes[bookId] || null);
-      } else {
-        renderButtons(container, bookId);
-      }
-    });
-  }).catch(function(){
-    cards.forEach(function(card){
-      var bookId = card.getAttribute('data-book-id');
-      var container = card.querySelector('.hype-check');
-      if(!container) return;
-      if(localVotes[bookId]){
-        renderResults(container, bookId, {preorder:0,curious:0,notforme:0}, localVotes[bookId]);
-      } else {
-        renderButtons(container, bookId);
-      }
-    });
-  });
-}
-if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
 })();
 </script>
 

@@ -234,6 +234,16 @@ footer .links a{color:var(--gold)}
   .month-pick-item.bjorn-pick img{width:150px}
 }
 
+/* Month identity: tile + big month name on every card */
+.month-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.month-tile{flex-shrink:0;width:64px;height:64px;border-radius:12px;background:var(--gold);color:#1a1a2e;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.month-tile .mt-mon{font-size:1.35rem;font-weight:800;letter-spacing:.06em}
+.month-tile .mt-year{font-size:.72rem;font-weight:700;letter-spacing:.08em;margin-top:5px}
+.month-name{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:900;color:var(--gold);line-height:1.1}
+.month-title{font-size:1rem!important;font-weight:400!important;color:#cfc3a6!important;margin-bottom:8px!important}
+.hero-title{font-size:1rem!important;font-weight:400!important;color:#cfc3a6!important}
+@media(max-width:500px){.month-tile{width:56px;height:56px}.month-tile .mt-mon{font-size:1.15rem}.month-name{font-size:1.5rem}}
+
 /* Newsletter CTA */
 .newsletter-cta{background:linear-gradient(135deg,#1a1a3e 0%,var(--card) 100%);border:1px solid rgba(230,169,25,.2);border-radius:var(--radius);padding:32px;margin:48px 0 32px;text-align:center}
 .newsletter-cta h2{font-size:1.3rem;color:var(--gold);margin-bottom:8px}
@@ -313,13 +323,13 @@ footer .links a{color:var(--gold)}
 </div>
 
 <div class="spotlight">
-  <a class="spotlight-cover" href="/monthly/november-2026#book-1"><img src="/images/covers/9781984881045.jpg" width="329" height="500" alt="The Law of the Sublime by Robert Greene"></a>
+  <a class="spotlight-cover" href="/monthly/december-2026#book-5"><img src="/images/covers/9781685893019.jpg" width="299" height="450" alt="God AI by Toby Walsh"></a>
   <div class="spotlight-body">
-    <span class="spotlight-label">⭐ Latest Pick of the Month · November 2026</span>
-    <div class="spotlight-title">The Law of the Sublime</div>
-    <div class="spotlight-author">Robert Greene</div>
-    <p class="spotlight-desc">After seven years, the author of The 48 Laws of Power turns from strategy to awe, reconnecting with nature, art, science and the way we perceive the world.</p>
-    <a class="spotlight-btn" href="/monthly/november-2026#book-1">See why it's the pick →</a>
+    <span class="spotlight-label">⭐ Latest Pick of the Month · December 2026</span>
+    <div class="spotlight-title">God AI</div>
+    <div class="spotlight-author">Toby Walsh</div>
+    <p class="spotlight-desc">A professor of artificial intelligence with more than forty years in the field asks whether superhuman AI will be the best thing that happens to us or the last.</p>
+    <a class="spotlight-btn" href="/monthly/december-2026#book-5">See why it's the pick →</a>
   </div>
 </div>
 
@@ -331,27 +341,14 @@ footer .links a{color:var(--gold)}
      HERO: CURRENT MONTH
      To update: change the month name, link, badge, and pick below.
      ============================================================ -->
-<a href="/monthly/december-2026" class="hero-month hero-link" id="coming-up">
-  <div class="hero-label">📅 Coming Up</div>
-  <div class="hero-title">8 Best Nonfiction Books Coming Out in December 2026 <span class="hero-badge">Early Preview</span></div>
-  <p style="color:var(--text);font-size:.95rem;margin-top:8px;">The 19th-century fight over whether atoms exist, Niels Bohr and quantum physics, how life remade the Earth, and two opposing books on AI. Eight books, no filler.</p>
-  <span class="month-cta">See the full December list →</span>
-</a>
-
 <!-- NEXT: JANUARY 2027 (early preview, whole-block link) -->
-<a href="/monthly/january-2027" class="hero-month hero-link">
-  <div class="hero-label">📅 Next</div>
+<a href="/monthly/january-2027" class="hero-month hero-link" id="coming-up">
+  <div class="hero-label">📅 Coming Up</div>
+  <div class="month-head"><div class="month-tile"><span class="mt-mon">JAN</span><span class="mt-year">2027</span></div><div class="month-name">January 2027</div></div>
   <div class="hero-title">14 Best Nonfiction Books Coming Out in January 2027 <span class="hero-badge">Early Preview</span></div>
   <p style="color:var(--text);font-size:.95rem;margin-top:8px;">Geoffrey Hinton on superintelligence, Arnold Schwarzenegger's action plan for a full life, the Dutch machine behind the chip war and a guide to sad books. Fourteen books, no filler.</p>
   <span class="month-cta">See the full January list →</span>
 </a>
-
-<!-- NEXT: FEBRUARY 2027 (no page yet; replace this block with a link when the page exists) -->
-<div class="hero-month hero-soon">
-  <div class="hero-label">📅 Next</div>
-  <div class="hero-title">February 2027 - Coming Soon</div>
-  <p style="color:var(--text);font-size:.95rem;margin-top:8px;">The February list is on its way. Curated, not aggregated.</p>
-</div>
 
 <!-- ============================================================
      ARCHIVE: 2026
@@ -362,10 +359,30 @@ footer .links a{color:var(--gold)}
 
 <div class="month-list">
 
+<!-- DECEMBER 2026 -->
+<a href="/monthly/december-2026" class="month-card">
+  <div class="month-card-top">
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">DEC</span><span class="mt-year">2026</span></div><div class="month-name">December 2026</div></div>
+    <div class="month-title">8 Best Nonfiction Books Coming Out in December 2026</div>
+    <div class="month-desc">The 19th-century fight over whether atoms exist, Niels Bohr and quantum physics, how life remade the Earth, and two opposing books on AI. Eight books, no filler.</div>
+    <span class="month-cta">See the full December list →</span>
+  </div>
+  <div class="month-picks">
+    <div class="month-pick-item bjorn-pick">
+      <img src="/images/covers/9781685893019.jpg" width="299" height="450" alt="God AI by Toby Walsh" loading="lazy">
+      <div class="month-pick-info">
+        <div class="month-pick-label bjorn">⭐ Bjorn's Pick</div>
+        <div class="month-pick-book">God AI</div>
+        <div class="month-pick-author">Toby Walsh</div>
+      </div>
+    </div>
+  </div>
+</a>
+
 <!-- NOVEMBER 2026 -->
 <a href="/monthly/november-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">November 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">NOV</span><span class="mt-year">2026</span></div><div class="month-name">November 2026</div></div>
     <div class="month-title">9 Best Nonfiction Books Coming Out in November 2026</div>
     <div class="month-desc">Robert Greene's return after seven years, the authorized Stephen Hawking biography, the oil embargo that rewired the world, and the telephone that broke civilisation. Nine books, no filler.</div>
     <span class="month-cta">See the full November list →</span>
@@ -385,7 +402,7 @@ footer .links a{color:var(--gold)}
 <!-- OCTOBER 2026 -->
 <a href="/monthly/october-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">October 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">OCT</span><span class="mt-year">2026</span></div><div class="month-name">October 2026</div></div>
     <div class="month-title">11 Best Nonfiction Books Coming Out in October 2026</div>
     <div class="month-desc">The death of reading, the AGI race, will versus attention, and the Gold Rush that broke America. Eleven books, no filler.</div>
     <span class="month-cta">See the full October list →</span>
@@ -405,7 +422,7 @@ footer .links a{color:var(--gold)}
 <!-- SEPTEMBER 2026 -->
 <a href="/monthly/september-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">September 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">SEP</span><span class="mt-year">2026</span></div><div class="month-name">September 2026</div></div>
     <div class="month-title">7 Best Nonfiction Releases - September 2026</div>
     <div class="month-desc">Do leaders actually change history? What if the problem isn't your willpower but the room you're standing in? Why are so many men unravelling? And will AI hand us discovery or take away connection? Seven books, no filler.</div>
     <span class="month-cta">See the full September list →</span>
@@ -433,7 +450,7 @@ footer .links a{color:var(--gold)}
 <!-- AUGUST 2026 -->
 <a href="/monthly/august-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">August 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">AUG</span><span class="mt-year">2026</span></div><div class="month-name">August 2026</div></div>
     <div class="month-title">5 Best Nonfiction Books Coming Out in August 2026</div>
     <div class="month-desc">What would Hannah Arendt say about our world? What happens when algorithms replace legislatures? How much of your life has the government quietly stolen through paperwork? Five books, no filler.</div>
     <span class="month-cta">See the full August list →</span>
@@ -453,7 +470,7 @@ footer .links a{color:var(--gold)}
 <!-- JULY 2026 -->
 <a href="/monthly/july-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">July 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">JUL</span><span class="mt-year">2026</span></div><div class="month-name">July 2026</div></div>
     <div class="month-title">7 Best Nonfiction Books Coming Out in July 2026</div>
     <div class="month-desc">Biological warfare scenarios, high-agency living, Marx for the AI age, dying languages, Thoreau's cure, surveillance capitalism's ancient roots, and a story that questions reality itself.</div>
     <span class="month-cta">See the full July list →</span>
@@ -481,7 +498,7 @@ footer .links a{color:var(--gold)}
 <!-- JUNE 2026 -->
 <a href="/monthly/june-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">June 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">JUN</span><span class="mt-year">2026</span></div><div class="month-name">June 2026</div></div>
     <div class="month-title">7 Best Nonfiction Books Coming Out in June 2026</div>
     <div class="month-desc">The first global financial crash, longevity science debunked, animal consciousness, Roman slavery and robots, and more.</div>
     <span class="month-cta">See the full June list →</span>
@@ -509,7 +526,7 @@ footer .links a{color:var(--gold)}
 <!-- MAY 2026 -->
 <a href="/monthly/may-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">May 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">MAY</span><span class="mt-year">2026</span></div><div class="month-name">May 2026</div></div>
     <div class="month-title">Best Nonfiction Books Coming Out in May 2026</div>
     <div class="month-desc">Creativity through constraints, the honesty crisis, Steve Jobs's lost decade, the dark side of empathy, and more.</div>
     <span class="month-cta">See the full May list →</span>
@@ -537,7 +554,7 @@ footer .links a{color:var(--gold)}
 <!-- APRIL 2026 -->
 <a href="/monthly/april-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">April 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">APR</span><span class="mt-year">2026</span></div><div class="month-name">April 2026</div></div>
     <div class="month-title">5 Best Nonfiction Books Coming Out in April 2026</div>
     <div class="month-desc">Jim Collins on life purpose, the follow-up to Attached, the Transcendentalists, Arthur C. Brooks on meaning, and the race to superintelligence.</div>
     <span class="month-cta">See the full April list →</span>
@@ -557,7 +574,7 @@ footer .links a{color:var(--gold)}
 <!-- MARCH 2026 -->
 <a href="/monthly/march-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">March 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">MAR</span><span class="mt-year">2026</span></div><div class="month-name">March 2026</div></div>
     <div class="month-title">Best Nonfiction Releases - March 2026</div>
     <div class="month-desc">Dark emotions, dark personalities, resilience, inequality, and two books on Elon Musk's mind.</div>
     <span class="month-cta">See the full March list →</span>
@@ -577,7 +594,7 @@ footer .links a{color:var(--gold)}
 <!-- FEBRUARY 2026 -->
 <a href="/monthly/february-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">February 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">FEB</span><span class="mt-year">2026</span></div><div class="month-name">February 2026</div></div>
     <div class="month-title">Best Nonfiction Releases - February 2026</div>
     <div class="month-desc">New laws of nature, space evolution, human dominance, persecuted scientists, consciousness, and Chinese internet culture.</div>
     <span class="month-cta">See the full February list →</span>
@@ -597,7 +614,7 @@ footer .links a{color:var(--gold)}
 <!-- JANUARY 2026 -->
 <a href="/monthly/january-2026" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">January 2026</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">JAN</span><span class="mt-year">2026</span></div><div class="month-name">January 2026</div></div>
     <div class="month-title">Best Nonfiction Releases - January 2026</div>
     <div class="month-desc">The philosophy of games, the science of alcohol, teenage hackers, rare earths, and the global trade war.</div>
     <span class="month-cta">See the full January list →</span>
@@ -623,7 +640,7 @@ footer .links a{color:var(--gold)}
 <!-- NOVEMBER 2025 -->
 <a href="/monthly/november-2025" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">November 2025</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">NOV</span><span class="mt-year">2025</span></div><div class="month-name">November 2025</div></div>
     <div class="month-title">Best Nonfiction Releases - November 2025</div>
     <div class="month-desc">Solitude, a millennium of sentimentality, how tech platforms extract our wealth, and a dystopian novel that's getting eerily close to reality.</div>
     <span class="month-cta">See the full November list →</span>
@@ -643,7 +660,7 @@ footer .links a{color:var(--gold)}
 <!-- OCTOBER 2025 -->
 <a href="/monthly/october-2025" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">October 2025</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">OCT</span><span class="mt-year">2025</span></div><div class="month-name">October 2025</div></div>
     <div class="month-title">Best Nonfiction Releases - October 2025</div>
     <div class="month-desc">Ryan Holiday's Stoic finale, the oral history of AI, behavioral economics meets algorithms, how intelligence emerges, and Morgan Housel on the art of spending.</div>
     <span class="month-cta">See the full October list →</span>
@@ -663,7 +680,7 @@ footer .links a{color:var(--gold)}
 <!-- SEPTEMBER 2025 -->
 <a href="/monthly/september-2025" class="month-card">
   <div class="month-card-top">
-    <div class="month-label">September 2025</div>
+    <div class="month-head"><div class="month-tile"><span class="mt-mon">SEP</span><span class="mt-year">2025</span></div><div class="month-name">September 2025</div></div>
     <div class="month-title">Best Nonfiction Releases - September 2025</div>
     <div class="month-desc">Social status as invisible force, the birth of the World Wide Web, eleven innovations that rewrote the rules, and Steven Pinker on the logic of common knowledge.</div>
     <span class="month-cta">See the full September list →</span>
