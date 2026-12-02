@@ -471,7 +471,8 @@ A concept page explains a big idea from the books BookLab reviews, built as a **
 
 ## Punctuation
 
-- **Never use em dashes (—) in visible text** that readers see. Use regular dashes (-) or rewrite the sentence instead. Em dashes in code, URLs, or encoded strings are fine as long as they're properly percent-encoded.
+- **Never use em dashes (—) in body text** that readers see. Use regular dashes (-) or rewrite the sentence instead. Em dashes in code, URLs, or encoded strings are fine as long as they're properly percent-encoded.
+- **Exception (Bjorn, 2026-12-02): page titles may use em dashes.** This covers the `<title>`, `og:title`, `twitter:title`, the H1 and the article card title, for example `21 Best Books on Human Nature (2026) — Ranked After 500+ Books`. Body text, taglines, descriptions and card blurbs still use regular dashes or a rewrite.
 
 ## Grok Bot contributor (identity note)
 
